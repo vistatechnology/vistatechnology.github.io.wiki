@@ -27,7 +27,7 @@ Eu como trabalhador da área, posso:
 ## Coletores da área
 
 **Q:** Quem são?  
-**R:** Trabalhadores regulares ou periódicos da área.
+**R:** Trabalhadores periódicos da área.
 
 Eu como trabalhador da área, posso:
 
