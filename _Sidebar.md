@@ -5,3 +5,5 @@
 * [Diagrama de Classes de Domínio](https://github.com/vistatechnology/vistatechnology.github.io/wiki/Diagrama-de-Classes-de-Dom%C3%ADnio)
 * [Especificação de Casos de Uso de Negócio](https://github.com/vistatechnology/vistatechnology.github.io/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso-de-Neg%C3%B3cio)
 * [Diagrama de Sequência](https://github.com/vistatechnology/vistatechnology.github.io/wiki/Diagrama-de-Sequ%C3%AAncia)
+* [Diagrama de Sequência Detalhado](https://github.com/vistatechnology/vistatechnology.github.io/wiki/Diagrama-de-Sequ%C3%AAncia-Detalhado)
+
