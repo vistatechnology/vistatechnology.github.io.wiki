@@ -7,5 +7,5 @@
 
 ## Caso 2: Procedimento de Coleta
 
-<img src="https://cdn.discordapp.com/attachments/882807764114604082/904960072113856563/caso2sequence.png">
+<img src="https://cdn.discordapp.com/attachments/882807764114604082/909664962954285066/coleta_normal.png">
 
