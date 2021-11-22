@@ -2,10 +2,10 @@
 
 ## Caso 1: Cadastro de Árvores
 
-<img src="https://cdn.discordapp.com/attachments/882807764114604082/904960075611906088/caso1sequence.png">
+<img src="https://cdn.discordapp.com/attachments/882807764114604082/912197480320479282/arvore_rem.png">
 
 
 ## Caso 2: Procedimento de Coleta
 
-<img src="https://cdn.discordapp.com/attachments/882807764114604082/909664962954285066/coleta_normal.png">
+<img src="https://cdn.discordapp.com/attachments/882807764114604082/912197480626651166/coleta_rem.png">
 
