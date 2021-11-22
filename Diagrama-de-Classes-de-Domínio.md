@@ -1,1 +1,1 @@
-![Diagrama de Classes de Domínio](https://media.discordapp.net/attachments/882807764114604082/900161794939682886/DiagramaClasses.png?width=960&height=441)
+![Diagrama de Classes de Domínio](https://cdn.discordapp.com/attachments/882807764114604082/912432321058209892/unknown.png?width=960&height=441)
