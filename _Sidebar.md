@@ -6,4 +6,4 @@
 * [Especificação de Casos de Uso de Negócio](https://github.com/vistatechnology/vistatechnology.github.io/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso-de-Neg%C3%B3cio)
 * [Diagrama de Sequência](https://github.com/vistatechnology/vistatechnology.github.io/wiki/Diagrama-de-Sequ%C3%AAncia)
 * [Diagrama de Sequência Detalhado](https://github.com/vistatechnology/vistatechnology.github.io/wiki/Diagrama-de-Sequ%C3%AAncia-Detalhado)
-
+* [Diagrama de Classes de Projeto](https://github.com/vistatechnology/vistatechnology.github.io/wiki/Diagrama-de-Classes-de-Projeto)
