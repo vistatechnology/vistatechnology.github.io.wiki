@@ -7,5 +7,5 @@
 
 ## Caso 2: Procedimento de Início de Colheita
 
-<img src="https://cdn.discordapp.com/attachments/882807764114604082/914026226027474944/colheita_rr.png">
+<img src="https://cdn.discordapp.com/attachments/750313490455068722/914059080656629760/colheita_rr.png">
 
